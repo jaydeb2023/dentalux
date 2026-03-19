@@ -1,0 +1,13 @@
+{
+  "name": "dentalux-kolkata",
+  "version": "1.0.0",
+  "description": "DentaLux — Premium Dental Clinic Website, Kolkata | Built by Evynta",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": ["dental", "clinic", "kolkata", "dentist", "implants", "orthodontics"],
+  "author": "Evynta <hello@evynta.com>",
+  "license": "ISC"
+}
